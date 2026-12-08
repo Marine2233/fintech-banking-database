@@ -6,6 +6,7 @@ phone VARCHAR(20) unique,
 birth_date DATE not null,
 registered_at TIMESTAMPTZ not null default CURRENT_TIMESTAMP,
 status VARCHAR(20) not null default 'ACTIVE',
+
 deleted_at TIMESTAMPTZ,
 
 constraint check_fullName_not_blank
