@@ -107,8 +107,8 @@ updated_at = current_timestamp,
 account_number = '40817810000000000100'
 where account_id = 1;
 
-delete from customers
-where customer_id =1;
+--delete from customers
+--where customer_id =1;
 
 insert into customers (full_name, email, phone, birth_date, status)
 values ('Тестов Тест Тестович', 'test.delete@example.com', '+79990009988', '1990-01-01', 'ACTIVE')

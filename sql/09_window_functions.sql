@@ -47,7 +47,8 @@ join customers c on a.customer_id  = c.customer_id )
 select dnq.full_name ,dnq.account_number ,dnq.balance,dnq.dr   from dense_rank_query dnq
 order by dnq.balance desc;
 
-with raitings_all_acc_nums_by_balance as(select a.account_number as acc_num , a.balance as balance ,
+with raitings_all_acc_nums_by_balance as(
+select a.account_number as acc_num , a.balance as balance ,
 rank() over(order by a.balance desc) as from_rank from accounts a
 join customers c on c.customer_id  = a.customer_id )
 select r.acc_num ,r.balance,r.from_rank   from ratings_all_acc_nums_by_balance   r
